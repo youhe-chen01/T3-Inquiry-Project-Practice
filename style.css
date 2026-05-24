@@ -1,0 +1,8 @@
+.header1{
+    width:100vw;
+    height:20vh;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+    background-color: yellow;
+}
